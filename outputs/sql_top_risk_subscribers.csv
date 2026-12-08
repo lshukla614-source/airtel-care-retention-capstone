@@ -1,0 +1,26 @@
+subscriber_id,name,city,plan_id,contract,tenure_months,monthly_charges_inr,support_calls_30d,open_tickets
+S0988,Farhan Reddy,Delhi,P02,month-to-month,1,579,4,0
+S1845,Meera Mehta,Bengaluru,P01,month-to-month,10,449,4,0
+S1829,Ritu Nair,Bengaluru,P06,month-to-month,2,799,3,1
+S2044,Meera Das,Pune,P06,month-to-month,3,899,3,0
+S0052,Sanjay Das,Mumbai,P06,month-to-month,10,799,3,0
+S1711,Ritu Khan,Pune,P05,month-to-month,9,649,3,0
+S1629,Farhan Nair,Hyderabad,P03,month-to-month,4,599,3,0
+S0257,Karan Gupta,Bengaluru,P02,month-to-month,7,579,3,0
+S0396,Deepak Das,Chennai,P05,month-to-month,11,549,3,0
+S1290,Asha Gupta,Chennai,P05,month-to-month,5,549,3,0
+S1160,Karan Rao,Bengaluru,P02,month-to-month,9,529,3,0
+S2236,Arjun Patel,Bengaluru,P02,month-to-month,11,529,3,0
+S1155,Farhan Mehta,Jaipur,P05,month-to-month,1,499,3,0
+S1974,Sanjay Nair,Jaipur,P05,month-to-month,3,499,3,0
+S1439,Pooja Khan,Kolkata,P02,month-to-month,3,479,3,0
+S1990,Deepak Reddy,Pune,P02,month-to-month,8,479,3,0
+S0966,Arjun Sharma,Mumbai,P01,month-to-month,7,449,3,0
+S0523,Vikram Sharma,Pune,P01,month-to-month,10,399,3,0
+S1538,Pooja Mehta,Pune,P01,month-to-month,2,349,3,0
+S1566,Vikram Nair,Bengaluru,P01,month-to-month,6,349,3,0
+S2148,Deepak Khan,Bengaluru,P01,month-to-month,9,299,3,0
+S0347,Ravi Joshi,Jaipur,P01,month-to-month,2,449,2,1
+S0625,Arjun Gupta,Mumbai,P07,month-to-month,9,1299,2,0
+S0949,Priya Sharma,Bengaluru,P07,month-to-month,4,1199,2,0
+S1221,Neha Patel,Bengaluru,P04,month-to-month,8,1049,2,0

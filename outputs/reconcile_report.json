@@ -1,0 +1,7 @@
+{
+  "churn_by_contract_max_diff": 0.0,
+  "plan_revenue_and_usage_max_diff": 0.0,
+  "usage_drop_vs_churn_max_diff": 0.0,
+  "overall_max_diff": 0.0,
+  "passed": true
+}

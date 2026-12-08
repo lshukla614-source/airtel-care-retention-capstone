@@ -1,0 +1,55 @@
+{
+  "closed_tickets_count": 3492,
+  "open_tickets_count": 76,
+  "descriptive": {
+    "mean": 26.0651,
+    "sd": 16.707,
+    "median": 21.9,
+    "q1": 14.9,
+    "q3": 32.9,
+    "iqr": 18.0,
+    "p90": 45.8,
+    "p95": 58.745,
+    "skewness": 2.0574,
+    "iqr_outlier_count": 160
+  },
+  "test1_app_vs_call_welch": {
+    "app_mean": 23.3622,
+    "call_mean": 28.4474,
+    "t_stat": -8.0123,
+    "p_value": 1.6994454592455842e-15,
+    "cohens_d": -0.3118
+  },
+  "test2_category_anova_kw": {
+    "f_stat": 210.2702,
+    "p_anova": 1.8092295144150336e-196,
+    "kw_stat": 883.4037,
+    "p_kruskal": 1.0395932554234814e-188
+  },
+  "test3_category_priority_chi2": {
+    "chi2_stat": 8.2019,
+    "dof": 10,
+    "p_value": 0.6091212175770725,
+    "cramers_v": 0.0343
+  },
+  "agent_paired_ttest": {
+    "mean_before": 27.7633,
+    "mean_after": 25.4867,
+    "t_stat": 7.4783,
+    "p_value": 3.0514613317878294e-08,
+    "cohens_d": 1.3653
+  },
+  "sampling_n200": {
+    "population_mean": 26.0651,
+    "srs_mean": 25.7665,
+    "srs_abs_error": 0.2986,
+    "stratified_mean": 25.4975,
+    "stratified_abs_error": 0.5676
+  },
+  "clt_n40_1000runs": {
+    "mean_of_sample_means": 26.0024,
+    "empirical_se": 2.7183,
+    "theoretical_se": 2.6416,
+    "sample_means_skewness": 0.354
+  }
+}

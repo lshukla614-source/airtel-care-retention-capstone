@@ -1,0 +1,18 @@
+{
+  "raw_row_count": 2450,
+  "missing_counts": {
+    "plan_id": 5,
+    "tenure_months": 90,
+    "monthly_charges_inr": 60,
+    "support_calls_30d": 25,
+    "cancellation_reason": 2111
+  },
+  "duplicate_subscriber_ids": 50,
+  "exact_duplicate_rows": 30,
+  "impossible_tenure_rows": 6,
+  "impossible_charges_rows": 8,
+  "inconsistent_total_billed_rows": 104,
+  "unparseable_signup_date_rows": 18,
+  "orphan_plan_id_rows": 7,
+  "missing_plan_id_rows": 5
+}

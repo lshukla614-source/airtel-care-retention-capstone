@@ -1,0 +1,3 @@
+max_attempts,tickets_processed,accepted,rejected,total_llm_calls,accept_rate_pct
+1,300,229,71,300,76.33
+3,300,292,8,379,97.33

@@ -1,0 +1,15 @@
+{
+  "row_counts": {
+    "plans": 8,
+    "agents": 30,
+    "subscribers": 2388,
+    "monthly_usage": 14328,
+    "tickets": 3568,
+    "kb_articles": 16
+  },
+  "constraint_tests": {
+    "orphan_ticket_blocked": true,
+    "bad_contract_blocked": true,
+    "zero_usage_allowed": true
+  }
+}

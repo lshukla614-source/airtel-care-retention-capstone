@@ -1,0 +1,9 @@
+{
+  "dropped_columns": [
+    "cancellation_reason",
+    "retention_offer_declined"
+  ],
+  "leaky_test_roc_auc": 1.0,
+  "clean_test_roc_auc": 0.9262,
+  "auc_inflation": 0.0738
+}

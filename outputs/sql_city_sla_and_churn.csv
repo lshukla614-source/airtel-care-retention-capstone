@@ -1,0 +1,9 @@
+city,subscribers,churn_rate_pct,closed_tickets,avg_res_hrs,p90_res_hrs
+Hyderabad,266,12.78,397,30.12,57.0
+Jaipur,144,12.5,227,27.68,47.5
+Kolkata,224,16.52,334,26.23,44.7
+Delhi,450,14.67,651,25.84,45.0
+Mumbai,396,15.66,571,25.83,44.2
+Pune,218,12.84,332,25.81,45.3
+Chennai,274,12.41,378,25.65,43.8
+Bengaluru,416,12.5,602,23.55,42.9

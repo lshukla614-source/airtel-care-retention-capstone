@@ -1,0 +1,3 @@
+usage_trend,subscribers,churned,churn_rate_pct
+drop_gt_30pct,138,116,84.06
+stable_or_mild,2250,215,9.56

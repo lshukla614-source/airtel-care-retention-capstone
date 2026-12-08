@@ -1,0 +1,16 @@
+{
+  "raw_rows": 2450,
+  "step1_exact_duplicates_dropped": 30,
+  "step2_stale_duplicates_dropped": 20,
+  "step3_bad_plan_id_dropped": 12,
+  "step4_text_standardised": true,
+  "step6_impossible_tenure_nulled": 6,
+  "step7_impossible_charges_nulled": 8,
+  "step5_tenure_imputed": 96,
+  "step5_charges_imputed": 68,
+  "step5_support_calls_imputed": 25,
+  "step8_total_billed_recomputed": 218,
+  "step9_signup_dates_repaired": 18,
+  "step10_post_clean_bad_rows": 0,
+  "clean_rows": 2388
+}

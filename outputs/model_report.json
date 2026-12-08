@@ -1,0 +1,61 @@
+{
+  "chosen_model": "LogisticRegression",
+  "chosen_strategy": "smote",
+  "test_roc_auc": 0.9198,
+  "test_pr_auc": 0.74,
+  "best_net_benefit_threshold": 0.35,
+  "chosen_threshold": 0.3,
+  "chosen_threshold_metrics": {
+    "threshold": 0.3,
+    "tp": 73,
+    "fp": 107,
+    "tn": 407,
+    "fn": 10,
+    "precision": 0.4056,
+    "recall": 0.8795,
+    "f1": 0.5551,
+    "net_benefit_inr": 260400
+  },
+  "top_10_features": [
+    {
+      "feature": "num__oct_to_prev5_ratio",
+      "coef": -1.925
+    },
+    {
+      "feature": "num__oct_gb",
+      "coef": -1.3639
+    },
+    {
+      "feature": "num__monthly_charges_inr",
+      "coef": 1.3476
+    },
+    {
+      "feature": "cat__contract_month-to-month",
+      "coef": 1.3353
+    },
+    {
+      "feature": "num__avg_gb_6m",
+      "coef": 1.0062
+    },
+    {
+      "feature": "num__tickets_90d",
+      "coef": 1.0027
+    },
+    {
+      "feature": "num__total_billed_inr",
+      "coef": -0.7916
+    },
+    {
+      "feature": "cat__contract_one-year",
+      "coef": -0.7392
+    },
+    {
+      "feature": "cat__contract_two-year",
+      "coef": -0.6299
+    },
+    {
+      "feature": "cat__city_Bengaluru",
+      "coef": -0.5987
+    }
+  ]
+}
